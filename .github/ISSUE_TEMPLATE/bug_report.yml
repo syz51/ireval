@@ -1,0 +1,50 @@
+name: Bug report
+description: Something in ireval produces a wrong metric, p-value, confidence interval, finding, or error.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Use minimal synthetic qrels and run excerpts rather than
+        private datasets. Report security problems privately instead (see SECURITY.md).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - ireval eval / score (metrics & trec_eval parity)
+        - ireval compare (significance tests, bootstrap, corrections, RNG)
+        - ireval check / findings (rf.finding/1)
+        - Input parsing (TREC / JSON Lines)
+        - Configuration (research.toml)
+        - Output formats / schemas (table, CSV, JSON, JSONL)
+        - Docs / packaging / CI
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What command and inputs you ran, what you expected (including any trec_eval / SciPy reference value), and what ireval reported.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproducer
+      description: Minimal synthetic qrels, run file(s), research.toml snippet (if any), and exact command line.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `ireval --version`, or the commit you built.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: macOS 15 arm64 / Ubuntu 24.04 x86_64, rustc 1.88.0

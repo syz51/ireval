@@ -62,7 +62,7 @@ How each reference is run:
 - **10.0-rc3** runs only where it does not abort: with `-c`, or when no qrels query is missing from the run.
 - **pytrec_eval** is skipped for level 0, which it rejects. The ranking is truncated in Python for `-M`.
 - **ir_measures (Judged@k) and ranx (nDCG, nDCG_exp)** receive a run whose scores encode `trec_eval`'s order, because their tie-breaking differs. Negative labels are dropped, since ireval treats them as unjudged. In `skip` mode, ir_measures' zero rows for absent queries are dropped.
-- **`trec_eval -c` aggregate NumRel** is not compared when the level is not 1 (see the README's divergences).
+- **`trec_eval -c` aggregate NumRel** is not compared when the level is not 1 (see [docs/metrics-and-parity.md](../docs/metrics-and-parity.md#known-divergences-from-reference-tools)).
 
 Every expected file stores, for each metric and query (`all` is the aggregate), the value and the references that produced it. The generator prints any disagreement between references. The committed fixtures have none beyond one unit in the last place, between pytrec_eval/ranx and the locally built `trec_eval`.
 

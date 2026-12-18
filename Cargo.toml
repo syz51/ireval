@@ -2,9 +2,12 @@
 name = "ireval"
 version = "0.3.0"
 edition = "2024"
-rust-version = "1.99"
+rust-version = "1.88"
 license = "MIT OR Apache-2.0"
 description = "Information-retrieval evaluation with trec_eval semantics and paired significance tests"
+homepage = "https://github.com/syz51/ireval"
+repository = "https://github.com/syz51/ireval"
+readme = "README.md"
 keywords = ["information-retrieval", "trec", "evaluation", "ndcg"]
 categories = ["command-line-utilities", "science"]
 
