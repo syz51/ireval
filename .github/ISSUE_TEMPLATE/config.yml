@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/syz51/ireval/security/advisories/new
+    about: Report it privately, not in an issue.
+  - name: Documentation and reference
+    url: https://github.com/syz51/ireval/blob/main/README.md
+    about: Overview, install, metrics, parity, significance tests, and output schemas.

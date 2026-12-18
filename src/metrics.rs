@@ -2,8 +2,8 @@
 //!
 //! Each function takes one query's ranking, already ordered as trec_eval
 //! orders it (score descending, ties by docid descending) and truncated to the
-//! maximum depth, mapped to judgments. See the README for each definition and
-//! the trec_eval or ir_measures measure it reproduces.
+//! maximum depth, mapped to judgments. See `docs/metrics-and-parity.md` for
+//! each definition and the trec_eval or ir_measures measure it reproduces.
 
 use std::fmt;
 
