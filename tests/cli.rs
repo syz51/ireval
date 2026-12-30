@@ -126,6 +126,15 @@ fn duplicates_are_refused_like_trec_eval() {
     assert_eq!(dup["severity"], "error");
     assert_eq!(dup["at"], "2026-11-07T03:00:00Z");
     assert_eq!(dup["subject"], "run_dup.txt:3");
+    let msg = dup["message"].as_str().unwrap();
+    assert!(
+        msg.contains("found; trec_eval rejects this run"),
+        "check should rewrite duplicate message: {msg}"
+    );
+    assert!(
+        !msg.contains("removed (kept the higher-ranked copy)"),
+        "check should not claim duplicates were removed: {msg}"
+    );
 }
 
 #[test]
