@@ -13,7 +13,7 @@ ireval compare qrels.txt bm25.run dense.run hybrid.run -m nDCG@10 --seed 1
 ireval check --format jsonl qrels.txt *.run               # findings only; exit 1 on errors
 ```
 
-`ireval score` is an alias of `ireval eval`. Use it where a tool refuses commands that contain the word `eval`, such as Claude Code's worktree isolation.
+`ireval score` is an alias of `ireval eval`. Use it where a tool refuses commands that contain the word `eval`, such as Claude Code's worktree isolation. The maintainer does not use Claude and does not intend to test anything using Claude; Claude compatibility is untested, and users and contributors may use or adapt it as they see fit.
 
 ## Install
 
